@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Contracts;
+namespace WhatsAppCloudApi\Contracts;
 
 /**
  * Interface for all WhatsApp message types.

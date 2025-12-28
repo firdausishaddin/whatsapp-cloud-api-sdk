@@ -2,22 +2,22 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp;
+namespace WhatsAppCloudApi;
 
 use Psr\Log\LoggerInterface;
 use Psr\Log\NullLogger;
-use CloudApi\WhatsApp\Contracts\MessageInterface;
-use CloudApi\WhatsApp\Exceptions\AuthenticationException;
-use CloudApi\WhatsApp\Exceptions\ValidationException;
-use CloudApi\WhatsApp\Http\HttpClient;
-use CloudApi\WhatsApp\Http\Response;
-use CloudApi\WhatsApp\Messages\InteractiveMessage;
-use CloudApi\WhatsApp\Messages\LocationMessage;
-use CloudApi\WhatsApp\Messages\MediaMessage;
-use CloudApi\WhatsApp\Messages\TemplateMessage;
-use CloudApi\WhatsApp\Messages\TextMessage;
-use CloudApi\WhatsApp\Templates\TemplateManager;
-use CloudApi\WhatsApp\Webhooks\WebhookHandler;
+use WhatsAppCloudApi\Contracts\MessageInterface;
+use WhatsAppCloudApi\Exceptions\AuthenticationException;
+use WhatsAppCloudApi\Exceptions\ValidationException;
+use WhatsAppCloudApi\Http\HttpClient;
+use WhatsAppCloudApi\Http\Response;
+use WhatsAppCloudApi\Messages\InteractiveMessage;
+use WhatsAppCloudApi\Messages\LocationMessage;
+use WhatsAppCloudApi\Messages\MediaMessage;
+use WhatsAppCloudApi\Messages\TemplateMessage;
+use WhatsAppCloudApi\Messages\TextMessage;
+use WhatsAppCloudApi\Templates\TemplateManager;
+use WhatsAppCloudApi\Webhooks\WebhookHandler;
 
 /**
  * Main WhatsApp Cloud API client.

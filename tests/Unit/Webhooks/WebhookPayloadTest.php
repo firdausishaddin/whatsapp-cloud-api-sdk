@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Tests\Unit\Webhooks;
+namespace WhatsAppCloudApi\Tests\Unit\Webhooks;
 
 use PHPUnit\Framework\TestCase;
-use CloudApi\WhatsApp\Enums\MessageStatus;
-use CloudApi\WhatsApp\Enums\MessageType;
-use CloudApi\WhatsApp\Enums\WebhookEvent;
-use CloudApi\WhatsApp\Webhooks\WebhookPayload;
+use WhatsAppCloudApi\Enums\MessageStatus;
+use WhatsAppCloudApi\Enums\MessageType;
+use WhatsAppCloudApi\Enums\WebhookEvent;
+use WhatsAppCloudApi\Webhooks\WebhookPayload;
 
 class WebhookPayloadTest extends TestCase
 {

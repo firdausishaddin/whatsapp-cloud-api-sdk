@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-use CloudApi\WhatsApp\Laravel\Http\Controllers\WebhookController;
+use WhatsAppCloudApi\Laravel\Http\Controllers\WebhookController;
 
 Route::group([
     'prefix' => config('whatsapp.webhook.path', 'webhook/whatsapp'),

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Http;
+namespace WhatsAppCloudApi\Http;
 
 use GuzzleHttp\Client;
 use GuzzleHttp\Exception\ClientException;
@@ -10,8 +10,8 @@ use GuzzleHttp\Exception\GuzzleException;
 use GuzzleHttp\Exception\ServerException;
 use Psr\Log\LoggerInterface;
 use Psr\Log\NullLogger;
-use CloudApi\WhatsApp\Exceptions\ApiException;
-use CloudApi\WhatsApp\Exceptions\AuthenticationException;
+use WhatsAppCloudApi\Exceptions\ApiException;
+use WhatsAppCloudApi\Exceptions\AuthenticationException;
 
 /**
  * HTTP client for WhatsApp Cloud API.

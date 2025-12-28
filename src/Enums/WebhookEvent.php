@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Enums;
+namespace WhatsAppCloudApi\Enums;
 
 /**
  * WhatsApp webhook event types.

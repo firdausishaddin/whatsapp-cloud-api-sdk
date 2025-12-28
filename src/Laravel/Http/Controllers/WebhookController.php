@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Laravel\Http\Controllers;
+namespace WhatsAppCloudApi\Laravel\Http\Controllers;
 
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 use Illuminate\Routing\Controller;
-use CloudApi\WhatsApp\Exceptions\WebhookException;
-use CloudApi\WhatsApp\Laravel\Events\WhatsAppMessageReceived;
-use CloudApi\WhatsApp\Laravel\Events\WhatsAppStatusUpdated;
-use CloudApi\WhatsApp\WhatsApp;
+use WhatsAppCloudApi\Exceptions\WebhookException;
+use WhatsAppCloudApi\Laravel\Events\WhatsAppMessageReceived;
+use WhatsAppCloudApi\Laravel\Events\WhatsAppStatusUpdated;
+use WhatsAppCloudApi\WhatsApp;
 
 class WebhookController extends Controller
 {

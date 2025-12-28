@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Exceptions;
+namespace WhatsAppCloudApi\Exceptions;
 
 /**
  * Exception thrown when the WhatsApp API returns an error.

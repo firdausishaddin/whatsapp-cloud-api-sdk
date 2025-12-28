@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Laravel;
+namespace WhatsAppCloudApi\Laravel;
 
 use Illuminate\Contracts\Support\DeferrableProvider;
 use Illuminate\Support\ServiceProvider;
-use CloudApi\WhatsApp\WhatsApp;
+use WhatsAppCloudApi\WhatsApp;
 
 class WhatsAppServiceProvider extends ServiceProvider implements DeferrableProvider
 {

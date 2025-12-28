@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Templates;
+namespace WhatsAppCloudApi\Templates;
 
-use CloudApi\WhatsApp\Enums\TemplateCategory;
-use CloudApi\WhatsApp\Http\HttpClient;
+use WhatsAppCloudApi\Enums\TemplateCategory;
+use WhatsAppCloudApi\Http\HttpClient;
 
 /**
  * Manages WhatsApp message templates.

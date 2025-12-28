@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Messages;
+namespace WhatsAppCloudApi\Messages;
 
-use CloudApi\WhatsApp\Enums\MessageType;
+use WhatsAppCloudApi\Enums\MessageType;
 
 /**
  * A simple text message.

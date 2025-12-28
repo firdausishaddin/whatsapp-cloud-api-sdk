@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Laravel\Events;
+namespace WhatsAppCloudApi\Laravel\Events;
 
 use Illuminate\Broadcasting\InteractsWithSockets;
 use Illuminate\Foundation\Events\Dispatchable;
 use Illuminate\Queue\SerializesModels;
-use CloudApi\WhatsApp\Enums\MessageStatus;
-use CloudApi\WhatsApp\Webhooks\WebhookPayload;
+use WhatsAppCloudApi\Enums\MessageStatus;
+use WhatsAppCloudApi\Webhooks\WebhookPayload;
 
 /**
  * Event dispatched when a WhatsApp message status is updated.

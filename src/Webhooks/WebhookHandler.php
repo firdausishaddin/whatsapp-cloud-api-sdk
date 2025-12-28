@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Webhooks;
+namespace WhatsAppCloudApi\Webhooks;
 
 use Closure;
 use Psr\Log\LoggerInterface;
 use Psr\Log\NullLogger;
-use CloudApi\WhatsApp\Enums\WebhookEvent;
-use CloudApi\WhatsApp\Exceptions\WebhookException;
+use WhatsAppCloudApi\Enums\WebhookEvent;
+use WhatsAppCloudApi\Exceptions\WebhookException;
 
 /**
  * Handles incoming WhatsApp webhooks.

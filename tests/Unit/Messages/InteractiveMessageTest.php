@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Tests\Unit\Messages;
+namespace WhatsAppCloudApi\Tests\Unit\Messages;
 
 use PHPUnit\Framework\TestCase;
-use CloudApi\WhatsApp\Messages\InteractiveMessage;
+use WhatsAppCloudApi\Messages\InteractiveMessage;
 
 class InteractiveMessageTest extends TestCase
 {

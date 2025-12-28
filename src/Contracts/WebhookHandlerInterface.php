@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Contracts;
+namespace WhatsAppCloudApi\Contracts;
 
-use CloudApi\WhatsApp\Webhooks\WebhookPayload;
+use WhatsAppCloudApi\Webhooks\WebhookPayload;
 
 /**
  * Interface for webhook handlers.

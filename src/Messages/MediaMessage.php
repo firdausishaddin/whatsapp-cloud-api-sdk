@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Messages;
+namespace WhatsAppCloudApi\Messages;
 
-use CloudApi\WhatsApp\Enums\MessageType;
-use CloudApi\WhatsApp\Exceptions\ValidationException;
+use WhatsAppCloudApi\Enums\MessageType;
+use WhatsAppCloudApi\Exceptions\ValidationException;
 
 /**
  * A media message (image, video, audio, document, sticker).

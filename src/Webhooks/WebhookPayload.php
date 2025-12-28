@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Webhooks;
+namespace WhatsAppCloudApi\Webhooks;
 
-use CloudApi\WhatsApp\Enums\MessageStatus;
-use CloudApi\WhatsApp\Enums\MessageType;
-use CloudApi\WhatsApp\Enums\WebhookEvent;
+use WhatsAppCloudApi\Enums\MessageStatus;
+use WhatsAppCloudApi\Enums\MessageType;
+use WhatsAppCloudApi\Enums\WebhookEvent;
 
 /**
  * Represents a parsed webhook payload from WhatsApp.

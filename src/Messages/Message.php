@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Messages;
+namespace WhatsAppCloudApi\Messages;
 
-use CloudApi\WhatsApp\Contracts\MessageInterface;
-use CloudApi\WhatsApp\Enums\MessageType;
+use WhatsAppCloudApi\Contracts\MessageInterface;
+use WhatsAppCloudApi\Enums\MessageType;
 
 /**
  * Base class for all WhatsApp messages.

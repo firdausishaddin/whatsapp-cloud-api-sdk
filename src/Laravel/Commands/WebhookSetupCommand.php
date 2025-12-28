@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Laravel\Commands;
+namespace WhatsAppCloudApi\Laravel\Commands;
 
 use Illuminate\Console\Command;
 use Illuminate\Support\Str;

@@ -2,13 +2,13 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Laravel\Facades;
+namespace WhatsAppCloudApi\Laravel\Facades;
 
 use Illuminate\Support\Facades\Facade;
-use CloudApi\WhatsApp\Contracts\MessageInterface;
-use CloudApi\WhatsApp\Http\Response;
-use CloudApi\WhatsApp\Templates\TemplateManager;
-use CloudApi\WhatsApp\Webhooks\WebhookHandler;
+use WhatsAppCloudApi\Contracts\MessageInterface;
+use WhatsAppCloudApi\Http\Response;
+use WhatsAppCloudApi\Templates\TemplateManager;
+use WhatsAppCloudApi\Webhooks\WebhookHandler;
 
 /**
  * @method static Response send(MessageInterface $message)
@@ -29,7 +29,7 @@ use CloudApi\WhatsApp\Webhooks\WebhookHandler;
  * @method static WebhookHandler webhook()
  * @method static TemplateManager templates()
  *
- * @see \CloudApi\WhatsApp\WhatsApp
+ * @see \WhatsAppCloudApi\WhatsApp
  */
 class WhatsApp extends Facade
 {
@@ -38,6 +38,6 @@ class WhatsApp extends Facade
      */
     protected static function getFacadeAccessor(): string
     {
-        return \CloudApi\WhatsApp\WhatsApp::class;
+        return \WhatsAppCloudApi\WhatsApp::class;
     }
 }

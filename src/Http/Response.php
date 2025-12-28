@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Http;
+namespace WhatsAppCloudApi\Http;
 
 /**
  * Represents a response from the WhatsApp API.

@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace CloudApi\WhatsApp\Messages;
+namespace WhatsAppCloudApi\Messages;
 
-use CloudApi\WhatsApp\Enums\InteractiveType;
-use CloudApi\WhatsApp\Enums\MessageType;
+use WhatsAppCloudApi\Enums\InteractiveType;
+use WhatsAppCloudApi\Enums\MessageType;
 
 /**
  * An interactive message (buttons, lists, etc.).
