@@ -49,7 +49,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "WhatsAppCloudApi\Tests\\": "tests/"
+            "WhatsAppCloudApi\\Tests\\": "tests/"
         }
     },
     "scripts": {
@@ -74,10 +74,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "WhatsAppCloudApi\Laravel\WhatsAppServiceProvider"
+                "WhatsAppCloudApi\\Laravel\\WhatsAppServiceProvider"
             ],
             "aliases": {
-                "WhatsApp": "WhatsAppCloudApi\Laravel\Facades\WhatsApp"
+                "WhatsApp": "WhatsAppCloudApi\\Laravel\\Facades\\WhatsApp"
             }
         }
     }
