@@ -1,0 +1,84 @@
+{
+    "name": "whatsapp-cloud-api/sdk",
+    "description": "A powerful, elegant PHP SDK for WhatsApp Cloud API. Send messages, handle webhooks, manage templates, and build conversational experiences with ease.",
+    "keywords": [
+        "whatsapp",
+        "whatsapp-api",
+        "whatsapp-cloud-api",
+        "meta",
+        "facebook",
+        "messaging",
+        "chatbot",
+        "notifications",
+        "sms-alternative",
+        "laravel",
+        "php"
+    ],
+    "homepage": "https://whatsapp-cloud-api.com",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Firdaus Ishaddin",
+            "email": "hello@whatsapp-cloud-api.com",
+            "role": "Developer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/firdausishaddin/whatsapp-cloud-api-sdk/issues",
+        "source": "https://github.com/firdausishaddin/whatsapp-cloud-api-sdk",
+        "docs": "https://whatsapp-cloud-api.com/docs"
+    },
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.0",
+        "psr/log": "^3.0",
+        "psr/http-message": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "mockery/mockery": "^1.6",
+        "phpstan/phpstan": "^1.10",
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^8.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "WhatsAppCloudApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WhatsAppCloudApi\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage",
+        "analyse": "vendor/bin/phpstan analyse src --level=8",
+        "format": "vendor/bin/pint",
+        "check": [
+            "@format",
+            "@analyse",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "phpstan/extension-installer": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "laravel": {
+            "providers": [
+                "WhatsAppCloudApi\Laravel\WhatsAppServiceProvider"
+            ],
+            "aliases": {
+                "WhatsApp": "WhatsAppCloudApi\Laravel\Facades\WhatsApp"
+            }
+        }
+    }
+}
